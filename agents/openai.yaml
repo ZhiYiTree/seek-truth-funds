@@ -1,0 +1,7 @@
+interface:
+  display_name: "实事求基"
+  short_description: "从事实出发，用统一政经框架分析、比较与选购基金"
+  default_prompt: "Use $seek-truth-funds with Maoist practice and contradiction analysis as the operating framework, Deng Xiaoping's development and reform tests, and Chen Yun's evidence comparison and comprehensive balance. Compare these funds through concrete user constraints, production and value realization, institutions and incentives, financial transmission, holdings, quantitative risk, valuation, conditional execution, scenarios, and a falsifiable review record."
+
+policy:
+  allow_implicit_invocation: true

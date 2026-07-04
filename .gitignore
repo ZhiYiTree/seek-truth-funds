@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# 测试与缓存
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# 虚拟环境
+venv/
+.venv/
+env/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+.workbuddy/
+.uploads/
+*.swp
+*.swo
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 本地数据缓存（akshare 数据落盘时使用）
+*.parquet
+*.db
+*.sqlite
+cache/
+
+# 反思日志本地存储（含个人投资记录，不应提交）
+reflection_log.jsonl
+reflection_log.db
